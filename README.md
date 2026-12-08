@@ -1,8 +1,8 @@
 # Firma de Correo Institucional
 
-[![Licencia MIT](https://img.shields.io/badge/licencia-MIT-blue.svg)](LICENSE)
-![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-4285F4?logo=google&logoColor=white)
-![Sin dependencias](https://img.shields.io/badge/dependencias-0-brightgreen)
+[![Licencia MIT](.github/badges/licencia-mit.svg)](LICENSE)
+![Google Apps Script](.github/badges/google-apps-script.svg)
+![Sin dependencias](.github/badges/sin-dependencias.svg)
 
 Aplicación web para que cada persona configure su firma de Gmail con el formato institucional, sin copiar y pegar HTML ni subir imágenes.
 
