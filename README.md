@@ -20,6 +20,7 @@ Cada usuario abre el enlace con su cuenta de Google Workspace, llena sus datos, 
 - [Estructura](#estructura)
 - [Versiones](#versiones)
 - [Datos](#datos)
+- [Caso de estudio](#caso-de-estudio)
 - [Licencia](#licencia)
 
 ## Cómo funciona
@@ -126,6 +127,10 @@ Los cambios de cada versión están en [Releases](../../releases).
 ## Datos
 
 La aplicación no guarda datos: lo que se escribe en el formulario solo se usa para armar la firma y queda en el Gmail de cada persona.
+
+## Caso de estudio
+
+El problema, las decisiones, los resultados y los límites de este proyecto están explicados en [su caso de estudio](https://yersongallardo.com/proyectos/firma-correo-institucional/), en mi sitio [yersongallardo.com](https://yersongallardo.com/).
 
 ## Licencia
 
